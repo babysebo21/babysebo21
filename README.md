@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm babysebo21
 
-<!--
-**babysebo21/babysebo21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I explore host telemetry, detection engineering, security research, and applied AI. I enjoy turning complex observations into clear, reusable documentation.
 
-Here are some ideas to get you started:
+## What I'm exploring
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Host telemetry & detection engineering
+Comparing Windows execution mechanisms and the telemetry they produce to better understand detection coverage.
+
+### Security research & documentation
+Structuring lab research around clear objectives, evidence, validation criteria, and peer review.
+
+### Applied AI & hardware planning
+Exploring image and video workflows and the compute and memory trade-offs of local and cloud-assisted work.
+
+## How I approach the work
+I value clear scope, repeatable methods, and a distinction between tested findings and ideas or assumptions. Examples shared here are intended as sanitized research summaries, with environment-specific details omitted.
+
+This profile is a work in progress.
